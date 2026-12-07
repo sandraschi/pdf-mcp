@@ -33,3 +33,7 @@ htmlcov/
 webapp/.vite/
 build/
 webapp/package-lock.json
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
