@@ -1,0 +1,10 @@
+INFO:pdf-mcp:Starting HTTP server on 127.0.0.1:11131
+INFO:     Started server process [296092]
+INFO:     Waiting for application startup.
+INFO:mcp.server.streamable_http_manager:StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:11131 (Press CTRL+C to quit)
+INFO:httpx:HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
